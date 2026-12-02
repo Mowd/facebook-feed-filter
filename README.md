@@ -2,6 +2,7 @@
 
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
 [![Firefox Add-on](https://img.shields.io/badge/Firefox-Add--on-orange.svg)](https://addons.mozilla.org/firefox/addon/facebook-feed-filter/)
+[![Chrome Web Store](https://img.shields.io/badge/Chrome-Web%20Store-blue.svg)][chrome-web-store]
 ![Version](https://img.shields.io/badge/version-1.1.0-green.svg)
 [![Maintenance](https://img.shields.io/badge/Maintained%3F-yes-green.svg)](https://github.com/Mowd/facebook-feed-filter/graphs/commit-activity)
 
@@ -38,8 +39,12 @@ If you find this project helpful, consider buying me a coffee!
 
 ## 📦 Installation
 
-### Option 1: Firefox Add-ons Store (Recommended)
-Install directly from Mozilla Add-ons: [Facebook Feed Filter](https://addons.mozilla.org/firefox/addon/facebook-feed-filter/)
+### Option 1: Install from your browser's store (Recommended)
+
+- **Chrome:** [Install from the Chrome Web Store][chrome-web-store].
+- **Firefox:** [Install from Firefox Add-ons](https://addons.mozilla.org/firefox/addon/facebook-feed-filter/).
+
+[chrome-web-store]: https://chromewebstore.google.com/detail/facebook-feed-filter-remo/nemnhmkpmmehegmnjgnmgodgicehcidm
 
 ### Option 2: Chrome Manual Installation (Development)
 
